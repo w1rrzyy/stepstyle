@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StepStyle - Магазин модной обуви</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="preloader">
+        <div class="loader">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+
+    <div class="scroll-progress"></div>
+
+    <header>
+        <nav>
+            <div class="logo">StepStyle</div>
+            <ul class="nav-links">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#products">Каталог</a></li>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+            
+            <div class="search-box">
+                <input type="search" id="productSearch" placeholder="Найти кроссовки..." autocomplete="off">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            </div>
+            
+            <div class="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1>StepStyle</h1>
+                <div class="typewriter" id="typewriter"></div>
+                <br>
+                <button class="cta-button" id="heroButton">Смотреть коллекцию</button>
+            </div>
+        </section>
+
+        <section class="stats" id="about">
+            <h2 class="section-title">Наши достижения</h2>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="5000">0</div>
+                    <p>Довольных клиентов</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="1500">0</div>
+                    <p>Моделей обуви</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="250">0</div>
+                    <p>Брендов</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="15">0</div>
+                    <p>Лет на рынке</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="products" id="products">
+            <h2 class="section-title">Новая коллекция</h2>
+            <div class="products-grid" id="productsGrid">
+                
+                <div class="product-card" data-id="1">
+                    <div class="product-image">
+                        <img src="https://i.ebayimg.com/images/g/zJgAAOSwIrtmRJpy/s-l1600.jpg" alt="Nike Air Force 1">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">Nike Air Force 1 Low</div>
+                        <div class="product-price" data-price="38000">38 000 ₸</div>
+                        <button class="add-to-cart" data-id="1">
+                            <i class="fa-solid fa-cart-shopping"></i> Добавить в корзину
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-id="2">
+                    <div class="product-image">
+                        <img src="https://cdnru.4stand.com/large/ea/33/ea3332939c87d0ffca33f57a22085c8d3561a4f9.webp" alt="Adidas Samba OG">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">Adidas Samba OG Black</div>
+                        <div class="product-price" data-price="35000">35 000 ₸</div>
+                        <button class="add-to-cart" data-id="2">
+                            <i class="fa-solid fa-cart-shopping"></i> Добавить в корзину
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-id="3">
+                    <div class="product-image">
+                        <img src="https://cdn.sanity.io/images/c1chvb1i/production/315498d62924fc408e128ab13f29f3df510f1722-1100x735.jpg/LEBRON-XII-NSW-LIFESTYLE-QS-DM0027_001_A_PREM.jpg" alt="Nike Air Max 97">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">Nike Air Max 97 Silver</div>
+                        <div class="product-price" data-price="55000">55 000 ₸</div>
+                        <button class="add-to-cart" data-id="3">
+                            <i class="fa-solid fa-cart-shopping"></i> Добавить в корзину
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-id="4">
+                    <div class="product-image">
+                        <img src="https://i8.amplience.net/i/jpl/fp_714035_a?v=1" alt="Adidas Superstar">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">Adidas Superstar White</div>
+                        <div class="product-price" data-price="32000">32 000 ₸</div>
+                        <button class="add-to-cart" data-id="4">
+                            <i class="fa-solid fa-cart-shopping"></i> Добавить в корзину
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-id="5">
+                    <div class="product-image">
+                        <img src="https://avatars.mds.yandex.net/i?id=c37ea2fdb0d0f87d09da9bd911628e0c_l-4687875-images-thumbs&n=13" alt="Nike Dunk Low">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">Nike Dunk Low Retro</div>
+                        <div class="product-price" data-price="45000">45 000 ₸</div>
+                        <button class="add-to-cart" data-id="5">
+                            <i class="fa-solid fa-cart-shopping"></i> Добавить в корзину
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-id="6">
+                    <div class="product-image">
+                        <img src="https://i.pinimg.com/originals/bc/7b/3d/bc7b3d96c630bcefa91378f9cc222dd0.jpg" alt="Adidas Gazelle">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">Adidas Gazelle Green</div>
+                        <div class="product-price" data-price="38990">38 990 ₸</div>
+                        <button class="add-to-cart" data-id="6">
+                            <i class="fa-solid fa-cart-shopping"></i> Добавить в корзину
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter" id="contact">
+            <h2>Подпишитесь на рассылку</h2>
+            <p>Получайте эксклюзивные предложения и новости первыми!</p>
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" class="newsletter-input" id="emailInput" placeholder="Введите ваш email" required>
+                <button type="submit" class="newsletter-button">Подписаться</button>
+            </form>
+            <div class="success-message" id="successMessage">
+                <i class="fa-solid fa-circle-check"></i> Спасибо за подписку!
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 StepStyle. Все права защищены.</p>
+    </footer>
+
+    <div class="cart-icon" id="cartIcon">
+        <i class="fa-solid fa-basket-shopping"></i>
+        <div class="cart-count" id="cartCount">0</div>
+    </div>
+
+    <div class="modal-overlay" id="cartModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">Корзина</h2>
+                <span class="close-modal" id="closeModal">&times;</span>
+            </div>
+            
+            <div id="cartView">
+                <div id="cartItems">
+                    <div class="empty-cart">Ваша корзина пуста 😔</div>
+                </div>
+                <div id="cartFooter" style="display: none;">
+                    <div class="cart-total">
+                        <span>Итого:</span>
+                        <span id="totalPrice">0 ₸</span>
+                    </div>
+                    <button class="checkout-btn" id="checkoutBtn">Перейти к оформлению</button>
+                </div>
+            </div>
+
+            <div class="checkout-form" id="checkoutForm">
+                <form id="orderForm">
+                    <div class="form-group">
+                        <label for="fullName">Имя и Фамилия</label>
+                        <input type="text" id="fullName" placeholder="Например: Иван Иванов" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="emailCheckout">Email</label>
+                        <input type="email" id="emailCheckout" placeholder="example@mail.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Телефон</label>
+                        <input type="tel" id="phone" placeholder="+7 (___) ___-__-__" maxlength="18" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="address">Адрес доставки</label>
+                        <input type="text" id="address" placeholder="Город, Улица, дом, квартира" required>
+                    </div>
+                    
+                    <h3>Данные карты</h3>
+                    <div class="form-group">
+                        <label for="cardNumber">Номер карты</label>
+                        <input type="text" id="cardNumber" placeholder="____ ____ ____ ____" maxlength="19" required>
+                        <div class="card-icons">
+                            <div class="card-icon"><i class="fa-brands fa-cc-visa"></i> VISA</div>
+                            <div class="card-icon"><i class="fa-brands fa-cc-mastercard"></i> MC</div>
+                            <div class="card-icon">МИР</div>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="cardExpiry">Срок действия</label>
+                            <input type="text" id="cardExpiry" placeholder="ММ/ГГ" maxlength="5" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="cardCvv">CVV</label>
+                            <input type="text" id="cardCvv" placeholder="***" maxlength="3" required>
+                        </div>
+                    </div>
+
+                    <div class="cart-total checkout-total-display">
+                        <span>К оплате:</span>
+                        <span id="checkoutTotal">0 ₸</span>
+                    </div>
+                    <button type="submit" class="submit-order-btn">
+                        <i class="fa-solid fa-credit-card"></i> Оплатить заказ
+                    </button>
+                    <button type="button" class="back-to-cart" id="backToCart">
+                        <i class="fa-solid fa-arrow-left"></i> Вернуться в корзину
+                    </button>
+                </form>
+            </div>
+
+            <div class="success-order" id="successOrder">
+                <div class="success-icon"><i class="fa-solid fa-check-circle"></i></div>
+                <h2>Заказ успешно оформлен!</h2>
+                <p style="margin: 20px 0; color: #666;">Номер заказа: #<span id="orderNumber"></span></p>
+                <p style="color: #666;">Мы отправили подтверждение на вашу почту.</p>
+                <button class="checkout-btn" id="continueBtn">
+                    <i class="fa-solid fa-shop"></i> Продолжить покупки
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
